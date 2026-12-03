@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/fishier-than-light/"
+"dataevents_special_fish_mawxml/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_fish_maw.xml:5
 msgid ""
@@ -11,6 +18,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:11
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISHING_STORE_INO2\"]/choice[1]/text"
 msgstr "Ignoriere es."
@@ -31,6 +39,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:41
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISHING_STORE_KILLED\"]/choice/text"
 msgstr "Fortfahren..."
@@ -50,6 +59,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:64
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISHING_MAW_QUEST\"]/choice[1]/event/choice/text"
 msgstr "Fortfahren..."
@@ -65,11 +75,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:74
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISHING_MAW_QUEST\"]/choice[2]/event/choice[1]/text"
 msgstr "Tue etwas an Bord des Schiffs."
 
 #: src-en/data/events_special_fish_maw.xml:78
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISHING_MAW_QUEST\"]/choice[2]/event/choice[2]/text"
 msgstr "Nichts tun."
@@ -80,16 +92,19 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:92
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"DESTROYED_FISH_MAW_ENEMY\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_fish_maw.xml:102
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW\"]/text"
 msgstr "Was willst du machen?"
 
 #: src-en/data/events_special_fish_maw.xml:104
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -535,6 +550,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:479
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_CONSUME\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -1135,6 +1151,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:970
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1145,6 +1162,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:980
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1155,6 +1173,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:990
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_3\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1165,6 +1184,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1000
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_4\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1175,6 +1195,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1010
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_5\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1185,6 +1206,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1020
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_6\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1195,6 +1217,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1030
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_7\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1205,6 +1228,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1040
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_8\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1215,6 +1239,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1050
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_9\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1225,6 +1250,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1060
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_0\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1235,6 +1261,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1072
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_11\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1245,6 +1272,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1082
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_12\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1255,6 +1283,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1092
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_13\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1265,6 +1294,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1102
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_14\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1275,6 +1305,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1112
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_15\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1285,6 +1316,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1122
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_16\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1295,6 +1327,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1132
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_17\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1305,6 +1338,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1142
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_18\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1315,6 +1349,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1152
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_19\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1325,6 +1360,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1162
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_10\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1335,6 +1371,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1174
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_21\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1345,6 +1382,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1184
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_22\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1355,6 +1393,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1194
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_23\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1365,6 +1404,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1204
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_24\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1375,6 +1415,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1214
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_25\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1385,6 +1426,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1224
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_26\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1395,6 +1437,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1234
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_27\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1405,6 +1448,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1244
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_28\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1415,6 +1459,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1254
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_29\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1425,6 +1470,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1264
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_20\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1435,6 +1481,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1276
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_31\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1445,6 +1492,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1286
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_32\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1455,6 +1503,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1296
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_33\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1465,6 +1514,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1306
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_34\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1475,6 +1525,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1316
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_35\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1485,6 +1536,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1326
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_36\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1495,6 +1547,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1336
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_37\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1505,6 +1558,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1348
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_41\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1515,6 +1569,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1358
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_42\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1525,6 +1580,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1368
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_43\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1535,6 +1591,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1378
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_44\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1545,6 +1602,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1388
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_45\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1555,6 +1613,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1398
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_46\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1565,6 +1624,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1408
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_47\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1575,6 +1635,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1418
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_48\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1585,6 +1646,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1428
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_49\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1595,6 +1657,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1438
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_40\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1605,6 +1668,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1448
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_4A\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1615,6 +1679,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1458
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_4B\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1625,6 +1690,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1468
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_4C\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1635,6 +1701,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1478
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_4D\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1645,6 +1712,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1488
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_4E\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1655,6 +1723,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1501
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_LASER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1665,6 +1734,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1510
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_ION\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1675,6 +1745,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1519
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_FLAK\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1685,6 +1756,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1528
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_BEAM\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1695,6 +1767,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1537
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_MINELAYER\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1705,6 +1778,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1546
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_MISSILE_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1715,6 +1789,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1555
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_FOOD_MISSILE_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1725,6 +1800,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1565
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_UNCOMMON\"]/choice/text"
 msgstr "Fortfahren..."
@@ -1735,6 +1811,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw.xml:1573
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw.xml$//event[@name=\"FISH_MAW_CONSUME_RARE\"]/choice/text"
 msgstr "Fortfahren..."
