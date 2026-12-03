@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/fishier-than-light/"
+"dataevents_special_lightspeedxmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_lightspeed.xml.append:23
 msgid ""
@@ -11,6 +18,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:27
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_ULTRA_RARE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -26,6 +34,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:50
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_RANDOM_1\"]/choice/text"
 msgstr "Fortfahren..."
@@ -36,6 +45,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:60
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_RANDOM_2\"]/choice/text"
 msgstr "Fortfahren..."
@@ -46,6 +56,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:70
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_RANDOM_3\"]/choice/text"
 msgstr "Fortfahren..."
@@ -86,6 +97,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:102
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_FISHGUN\"]/choice/text"
 msgstr "Fortfahren..."
@@ -111,6 +123,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:126
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_FED_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -121,6 +134,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:136
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_CIV_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -131,6 +145,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:146
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_ENGI_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -141,6 +156,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:156
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_ZOL_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -151,6 +167,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:166
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_ORC_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -161,6 +178,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:176
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_MAN_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -171,6 +189,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:186
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_CRY_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -181,6 +200,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:196
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_ROCK_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -196,6 +216,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:212
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_PIR_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -206,6 +227,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:222
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_LAN_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -216,6 +238,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:232
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_SLUG_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -226,6 +249,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:242
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_LEECH_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -236,6 +260,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:260
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_ANCIENT_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
@@ -246,6 +271,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_lightspeed.xml.append:270
+#, fuzzy
 msgid ""
 "data/events_special_lightspeed.xml.append$//event[@name=\"FISH_NEXUS_GIVE\"]/choice/text"
 msgstr "Fortfahren..."
