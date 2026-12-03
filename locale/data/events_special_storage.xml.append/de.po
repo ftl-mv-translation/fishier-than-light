@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/fishier-than-light/"
+"dataevents_special_storagexmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:5
 msgid ""
@@ -40,11 +47,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:41
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/text"
 msgstr "Was willst du machen?"
 
 #: src-en/data/events_special_storage.xml.append:43
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -119,6 +128,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:127
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[1]/text"
 msgstr "Doch nicht."
@@ -134,6 +144,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:140
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[@req=\"FISHING_ROD_0\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -149,6 +160,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:155
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[@req=\"FISHING_ROD_1\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -164,6 +176,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:170
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[4]/event/choice/text"
 msgstr "Fortfahren..."
@@ -179,6 +192,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:185
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[5]/event/choice/text"
 msgstr "Fortfahren..."
@@ -194,6 +208,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:200
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[@req=\"FISHING_ROD_2_P\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -209,6 +224,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:215
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[@req=\"FISHING_ROD_3\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -224,6 +240,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:230
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING\"]/choice[@req=\"BLUELIST_FISHING_RODS_UP\"]/event/choice[@req=\"FISHING_ROD_3_P\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -464,6 +481,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:573
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_FOOD\"]/choice[@req=\"FISH_FOOD_37\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -474,6 +492,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:578
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_FOOD\"]/choice[@req=\"FISH_FOOD_37\"]/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -484,6 +503,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:585
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_FOOD\"]/choice[@req=\"FISH_FOOD_37\"]/event/choice/event/choice/event/choice/text"
 msgstr "Fortfahren..."
@@ -499,6 +519,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:605
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_FOOD\"]/choice[@req=\"FISH_FOOD_41\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -602,6 +623,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:765
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_LASER_3\""
 " and not(@lvl)]/event/choice/text"
@@ -626,6 +648,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:782
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_MISSILES\""
 " and not(@lvl)]/event/choice/text"
@@ -650,6 +673,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:799
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_BEAM_3\""
 " and not(@lvl)]/event/choice/text"
@@ -674,6 +698,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:816
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_HAVOC\""
 " and not(@lvl)]/event/choice/text"
@@ -698,6 +723,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:833
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_ION_2\""
 " and not(@lvl)]/event/choice/text"
@@ -722,6 +748,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:850
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_FOCUS\""
 " and not(@lvl)]/event/choice/text"
@@ -746,6 +773,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:867
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_BOMB\""
 " and not(@lvl)]/event/choice/text"
@@ -770,6 +798,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:884
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_COMBAT_LASER_2\""
 " and not(@lvl)]/event/choice/text"
@@ -794,6 +823,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:901
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_DEFENSE_1\""
 " and not(@lvl)]/event/choice/text"
@@ -818,6 +848,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:918
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_COMBAT_ION\""
 " and not(@lvl)]/event/choice/text"
@@ -842,12 +873,14 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:935
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[@req=\"ANCIENT_COMBAT_MISSILE\""
 " and not(@lvl)]/event/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:942
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_ANC_UPGRADE\"]/choice[23]/text"
 msgstr "Doch nicht."
@@ -858,6 +891,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:954
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -898,6 +932,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:987
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY_1\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -1148,6 +1183,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1166
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY_2\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -1398,6 +1434,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1345
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY_3\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -1648,6 +1685,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1524
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY_4\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -1826,6 +1864,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1652
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY_5\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -2102,6 +2141,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1844
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISH_GLOSSARY_6\"]/choice[1]/text"
 msgstr "Zurückgehen."
@@ -2295,6 +2335,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1986
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_UPGRADE\"]/choice[@req=\"fish_inaug_bait_check\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2310,6 +2351,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2017
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_UPGRADE\"]/choice[@req=\"FISH_INAUG_SAFE\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2325,6 +2367,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2034
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_UPGRADE\"]/choice[@req=\"FISH_INAUG_REPEL\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2340,6 +2383,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2071
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_UPGRADE\"]/choice[@req=\"FISH_INAUG_SPEED\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2355,6 +2399,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2085
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_UPGRADE\"]/choice[@req=\"FISH_INAUG_HIGHER\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2370,6 +2415,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2102
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_UPGRADE\"]/choice[@req=\"FISH_INAUG_GRAV\"]/event/choice/text"
 msgstr "Fortfahren..."
@@ -2386,11 +2432,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2132
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_INFO\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2143
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_BAIT\"]/text"
 msgstr "Was willst du machen?"
@@ -2811,6 +2859,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2787
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_11\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2821,6 +2870,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2797
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_12\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2831,6 +2881,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2807
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_13\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2841,6 +2892,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2817
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_14\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2851,6 +2903,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2827
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_15\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2861,6 +2914,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2837
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_21\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2871,6 +2925,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2847
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_22\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2881,6 +2936,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2857
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_23\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2891,6 +2947,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2867
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_24\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2901,6 +2958,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2877
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_25\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2911,6 +2969,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2887
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_31\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2921,6 +2980,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2897
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_32\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2931,6 +2991,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2907
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_33\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2941,6 +3002,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2917
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_34\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2951,6 +3013,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2927
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_35\"]/choice/text"
 msgstr "Fortfahren..."
@@ -2961,11 +3024,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2937
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"FISH_INSTALL_BAIT_DOUBLE\"]/choice/text"
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2944
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_BOUNTY\"]/text"
 msgstr "Was willst du machen?"
@@ -3969,6 +4034,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3663
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_1\""
 " and @lvl=\"1\"]/event/text"
@@ -3981,6 +4047,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3671
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_1\""
 " and @lvl=\"2\"]/event/text"
@@ -3993,6 +4060,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3679
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_1\""
 " and @lvl=\"3\"]/event/text"
@@ -4005,6 +4073,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3687
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_1\""
 " and @lvl=\"4\"]/event/text"
@@ -4017,6 +4086,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3695
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_1\""
 " and @lvl=\"5\"]/event/text"
@@ -4029,6 +4099,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3704
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_2\""
 " and @lvl=\"1\"]/event/text"
@@ -4041,6 +4112,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3712
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_2\""
 " and @lvl=\"2\"]/event/text"
@@ -4053,6 +4125,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3720
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_2\""
 " and @lvl=\"3\"]/event/text"
@@ -4065,6 +4138,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3728
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_2\""
 " and @lvl=\"4\"]/event/text"
@@ -4077,6 +4151,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3736
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_2\""
 " and @lvl=\"5\"]/event/text"
@@ -4089,6 +4164,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3745
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_3\""
 " and @lvl=\"1\"]/event/text"
@@ -4101,6 +4177,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3753
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_3\""
 " and @lvl=\"2\"]/event/text"
@@ -4113,6 +4190,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3761
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_3\""
 " and @lvl=\"3\"]/event/text"
@@ -4125,6 +4203,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3769
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_3\""
 " and @lvl=\"4\"]/event/text"
@@ -4137,6 +4216,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3777
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_3\""
 " and @lvl=\"5\"]/event/text"
@@ -4149,6 +4229,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3786
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_4\""
 " and @lvl=\"1\"]/event/text"
@@ -4161,6 +4242,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3794
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_4\""
 " and @lvl=\"2\"]/event/text"
@@ -4173,6 +4255,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3802
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_4\""
 " and @lvl=\"3\"]/event/text"
@@ -4185,6 +4268,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3810
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_4\""
 " and @lvl=\"4\"]/event/text"
@@ -4197,6 +4281,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3818
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_4\""
 " and @lvl=\"5\"]/event/text"
@@ -4209,6 +4294,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3827
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_5\""
 " and @lvl=\"1\"]/event/text"
@@ -4221,6 +4307,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3835
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_5\""
 " and @lvl=\"2\"]/event/text"
@@ -4233,6 +4320,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3843
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_5\""
 " and @lvl=\"3\"]/event/text"
@@ -4245,6 +4333,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3851
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_5\""
 " and @lvl=\"4\"]/event/text"
@@ -4257,6 +4346,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3859
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_5\""
 " and @lvl=\"5\"]/event/text"
@@ -4269,6 +4359,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3868
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_6\""
 " and @lvl=\"1\"]/event/text"
@@ -4281,6 +4372,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3876
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_6\""
 " and @lvl=\"2\"]/event/text"
@@ -4293,6 +4385,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3884
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_6\""
 " and @lvl=\"3\"]/event/text"
@@ -4305,6 +4398,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3892
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_6\""
 " and @lvl=\"4\"]/event/text"
@@ -4317,6 +4411,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3900
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_6\""
 " and @lvl=\"5\"]/event/text"
@@ -4329,6 +4424,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3909
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_7\""
 " and @lvl=\"1\"]/event/text"
@@ -4341,6 +4437,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3917
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_7\""
 " and @lvl=\"2\"]/event/text"
@@ -4353,6 +4450,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3925
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_7\""
 " and @lvl=\"3\"]/event/text"
@@ -4365,6 +4463,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3933
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_7\""
 " and @lvl=\"4\"]/event/text"
@@ -4377,6 +4476,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3941
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_7\""
 " and @lvl=\"5\"]/event/text"
@@ -4389,6 +4489,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3950
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_8\""
 " and @lvl=\"1\"]/event/text"
@@ -4401,6 +4502,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3958
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_8\""
 " and @lvl=\"2\"]/event/text"
@@ -4413,6 +4515,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3966
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_8\""
 " and @lvl=\"3\"]/event/text"
@@ -4425,6 +4528,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3974
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_8\""
 " and @lvl=\"4\"]/event/text"
@@ -4437,6 +4541,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3982
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_8\""
 " and @lvl=\"5\"]/event/text"
@@ -4449,6 +4554,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3991
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_9\""
 " and @lvl=\"1\"]/event/text"
@@ -4461,6 +4567,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:3999
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_9\""
 " and @lvl=\"2\"]/event/text"
@@ -4473,6 +4580,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4007
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_9\""
 " and @lvl=\"3\"]/event/text"
@@ -4485,6 +4593,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4015
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_9\""
 " and @lvl=\"4\"]/event/text"
@@ -4497,6 +4606,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4023
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_9\""
 " and @lvl=\"5\"]/event/text"
@@ -4509,6 +4619,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4032
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_0\""
 " and @lvl=\"1\"]/event/text"
@@ -4521,6 +4632,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4040
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_0\""
 " and @lvl=\"2\"]/event/text"
@@ -4533,6 +4645,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4048
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_0\""
 " and @lvl=\"3\"]/event/text"
@@ -4545,6 +4658,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4056
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_0\""
 " and @lvl=\"4\"]/event/text"
@@ -4557,6 +4671,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4064
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_1\"]/choice[@req=\"FISH_AUG_0\""
 " and @lvl=\"5\"]/event/text"
@@ -4579,6 +4694,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4081
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_11\""
 " and @lvl=\"1\"]/event/text"
@@ -4591,6 +4707,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4089
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_11\""
 " and @lvl=\"2\"]/event/text"
@@ -4603,6 +4720,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4097
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_11\""
 " and @lvl=\"3\"]/event/text"
@@ -4615,6 +4733,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4105
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_11\""
 " and @lvl=\"4\"]/event/text"
@@ -4627,6 +4746,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4113
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_11\""
 " and @lvl=\"5\"]/event/text"
@@ -4639,6 +4759,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4122
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_12\""
 " and @lvl=\"1\"]/event/text"
@@ -4651,6 +4772,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4130
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_12\""
 " and @lvl=\"2\"]/event/text"
@@ -4663,6 +4785,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4138
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_12\""
 " and @lvl=\"3\"]/event/text"
@@ -4675,6 +4798,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4146
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_12\""
 " and @lvl=\"4\"]/event/text"
@@ -4687,6 +4811,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4154
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_12\""
 " and @lvl=\"5\"]/event/text"
@@ -4699,6 +4824,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4163
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_13\""
 " and @lvl=\"1\"]/event/text"
@@ -4711,6 +4837,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4171
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_13\""
 " and @lvl=\"2\"]/event/text"
@@ -4723,6 +4850,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4179
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_13\""
 " and @lvl=\"3\"]/event/text"
@@ -4735,6 +4863,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4187
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_13\""
 " and @lvl=\"4\"]/event/text"
@@ -4747,6 +4876,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4195
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_13\""
 " and @lvl=\"5\"]/event/text"
@@ -4759,6 +4889,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4204
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_14\""
 " and @lvl=\"1\"]/event/text"
@@ -4771,6 +4902,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4212
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_14\""
 " and @lvl=\"2\"]/event/text"
@@ -4783,6 +4915,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4220
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_14\""
 " and @lvl=\"3\"]/event/text"
@@ -4795,6 +4928,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4228
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_14\""
 " and @lvl=\"4\"]/event/text"
@@ -4807,6 +4941,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4236
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_14\""
 " and @lvl=\"5\"]/event/text"
@@ -4819,6 +4954,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4245
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_15\""
 " and @lvl=\"1\"]/event/text"
@@ -4831,6 +4967,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4253
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_15\""
 " and @lvl=\"2\"]/event/text"
@@ -4843,6 +4980,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4261
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_15\""
 " and @lvl=\"3\"]/event/text"
@@ -4855,6 +4993,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4269
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_15\""
 " and @lvl=\"4\"]/event/text"
@@ -4867,6 +5006,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4277
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_15\""
 " and @lvl=\"5\"]/event/text"
@@ -4879,6 +5019,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4286
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_16\""
 " and @lvl=\"1\"]/event/text"
@@ -4891,6 +5032,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4294
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_16\""
 " and @lvl=\"2\"]/event/text"
@@ -4903,6 +5045,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4302
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_16\""
 " and @lvl=\"3\"]/event/text"
@@ -4915,6 +5058,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4310
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_16\""
 " and @lvl=\"4\"]/event/text"
@@ -4927,6 +5071,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4318
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_16\""
 " and @lvl=\"5\"]/event/text"
@@ -4939,6 +5084,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4327
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_17\""
 " and @lvl=\"1\"]/event/text"
@@ -4951,6 +5097,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4335
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_17\""
 " and @lvl=\"2\"]/event/text"
@@ -4963,6 +5110,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4343
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_17\""
 " and @lvl=\"3\"]/event/text"
@@ -4975,6 +5123,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4351
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_17\""
 " and @lvl=\"4\"]/event/text"
@@ -4987,6 +5136,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4359
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_17\""
 " and @lvl=\"5\"]/event/text"
@@ -4999,6 +5149,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4368
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_18\""
 " and @lvl=\"1\"]/event/text"
@@ -5011,6 +5162,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4376
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_18\""
 " and @lvl=\"2\"]/event/text"
@@ -5023,6 +5175,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4384
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_18\""
 " and @lvl=\"3\"]/event/text"
@@ -5035,6 +5188,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4392
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_18\""
 " and @lvl=\"4\"]/event/text"
@@ -5047,6 +5201,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4400
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_18\""
 " and @lvl=\"5\"]/event/text"
@@ -5059,6 +5214,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4409
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_19\""
 " and @lvl=\"1\"]/event/text"
@@ -5071,6 +5227,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4417
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_19\""
 " and @lvl=\"2\"]/event/text"
@@ -5083,6 +5240,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4425
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_19\""
 " and @lvl=\"3\"]/event/text"
@@ -5095,6 +5253,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4433
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_19\""
 " and @lvl=\"4\"]/event/text"
@@ -5107,6 +5266,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4441
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_19\""
 " and @lvl=\"5\"]/event/text"
@@ -5119,6 +5279,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4450
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_10\""
 " and @lvl=\"1\"]/event/text"
@@ -5131,6 +5292,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4458
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_10\""
 " and @lvl=\"2\"]/event/text"
@@ -5143,6 +5305,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4466
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_10\""
 " and @lvl=\"3\"]/event/text"
@@ -5155,6 +5318,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4474
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_10\""
 " and @lvl=\"4\"]/event/text"
@@ -5167,6 +5331,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4482
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_2\"]/choice[@req=\"FISH_AUG_10\""
 " and @lvl=\"5\"]/event/text"
@@ -5189,6 +5354,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4499
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_21\""
 " and @lvl=\"1\"]/event/text"
@@ -5201,6 +5367,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4507
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_21\""
 " and @lvl=\"2\"]/event/text"
@@ -5213,6 +5380,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4515
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_21\""
 " and @lvl=\"3\"]/event/text"
@@ -5225,6 +5393,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4523
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_21\""
 " and @lvl=\"4\"]/event/text"
@@ -5237,6 +5406,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4531
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_21\""
 " and @lvl=\"5\"]/event/text"
@@ -5249,6 +5419,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4540
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_22\""
 " and @lvl=\"1\"]/event/text"
@@ -5261,6 +5432,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4548
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_22\""
 " and @lvl=\"2\"]/event/text"
@@ -5273,6 +5445,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4556
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_22\""
 " and @lvl=\"3\"]/event/text"
@@ -5285,6 +5458,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4564
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_22\""
 " and @lvl=\"4\"]/event/text"
@@ -5297,6 +5471,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4572
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_22\""
 " and @lvl=\"5\"]/event/text"
@@ -5309,6 +5484,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4581
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_23\""
 " and @lvl=\"1\"]/event/text"
@@ -5321,6 +5497,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4589
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_23\""
 " and @lvl=\"2\"]/event/text"
@@ -5333,6 +5510,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4597
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_23\""
 " and @lvl=\"3\"]/event/text"
@@ -5345,6 +5523,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4605
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_23\""
 " and @lvl=\"4\"]/event/text"
@@ -5357,6 +5536,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4613
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_23\""
 " and @lvl=\"5\"]/event/text"
@@ -5369,6 +5549,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4622
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_24\""
 " and @lvl=\"1\"]/event/text"
@@ -5381,6 +5562,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4630
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_24\""
 " and @lvl=\"2\"]/event/text"
@@ -5393,6 +5575,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4638
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_24\""
 " and @lvl=\"3\"]/event/text"
@@ -5405,6 +5588,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4646
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_24\""
 " and @lvl=\"4\"]/event/text"
@@ -5417,6 +5601,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4654
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_24\""
 " and @lvl=\"5\"]/event/text"
@@ -5429,6 +5614,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4663
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_25\""
 " and @lvl=\"1\"]/event/text"
@@ -5441,6 +5627,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4671
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_25\""
 " and @lvl=\"2\"]/event/text"
@@ -5453,6 +5640,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4679
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_25\""
 " and @lvl=\"3\"]/event/text"
@@ -5465,6 +5653,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4687
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_25\""
 " and @lvl=\"4\"]/event/text"
@@ -5477,6 +5666,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4695
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_25\""
 " and @lvl=\"5\"]/event/text"
@@ -5489,6 +5679,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4704
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_26\""
 " and @lvl=\"1\"]/event/text"
@@ -5501,6 +5692,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4712
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_26\""
 " and @lvl=\"2\"]/event/text"
@@ -5513,6 +5705,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4720
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_26\""
 " and @lvl=\"3\"]/event/text"
@@ -5525,6 +5718,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4728
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_26\""
 " and @lvl=\"4\"]/event/text"
@@ -5537,6 +5731,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4736
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_26\""
 " and @lvl=\"5\"]/event/text"
@@ -5549,6 +5744,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4745
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_27\""
 " and @lvl=\"1\"]/event/text"
@@ -5561,6 +5757,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4753
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_27\""
 " and @lvl=\"2\"]/event/text"
@@ -5573,6 +5770,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4761
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_27\""
 " and @lvl=\"3\"]/event/text"
@@ -5585,6 +5783,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4769
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_27\""
 " and @lvl=\"4\"]/event/text"
@@ -5597,6 +5796,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4777
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_27\""
 " and @lvl=\"5\"]/event/text"
@@ -5609,6 +5809,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4786
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_28\""
 " and @lvl=\"1\"]/event/text"
@@ -5621,6 +5822,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4794
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_28\""
 " and @lvl=\"2\"]/event/text"
@@ -5633,6 +5835,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4802
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_28\""
 " and @lvl=\"3\"]/event/text"
@@ -5645,6 +5848,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4810
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_28\""
 " and @lvl=\"4\"]/event/text"
@@ -5657,6 +5861,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4818
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_28\""
 " and @lvl=\"5\"]/event/text"
@@ -5669,6 +5874,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4827
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_29\""
 " and @lvl=\"1\"]/event/text"
@@ -5681,6 +5887,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4835
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_29\""
 " and @lvl=\"2\"]/event/text"
@@ -5693,6 +5900,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4843
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_29\""
 " and @lvl=\"3\"]/event/text"
@@ -5705,6 +5913,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4851
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_29\""
 " and @lvl=\"4\"]/event/text"
@@ -5717,6 +5926,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4859
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_29\""
 " and @lvl=\"5\"]/event/text"
@@ -5729,6 +5939,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4868
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_20\""
 " and @lvl=\"1\"]/event/text"
@@ -5741,6 +5952,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4876
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_20\""
 " and @lvl=\"2\"]/event/text"
@@ -5753,6 +5965,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4884
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_20\""
 " and @lvl=\"3\"]/event/text"
@@ -5765,6 +5978,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4892
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_20\""
 " and @lvl=\"4\"]/event/text"
@@ -5777,6 +5991,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4900
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_3\"]/choice[@req=\"FISH_AUG_20\""
 " and @lvl=\"5\"]/event/text"
@@ -5799,6 +6014,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4917
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_31\""
 " and @lvl=\"1\"]/event/text"
@@ -5811,6 +6027,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4925
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_31\""
 " and @lvl=\"2\"]/event/text"
@@ -5823,6 +6040,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4933
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_31\""
 " and @lvl=\"3\"]/event/text"
@@ -5835,6 +6053,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4941
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_31\""
 " and @lvl=\"4\"]/event/text"
@@ -5847,6 +6066,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4949
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_31\""
 " and @lvl=\"5\"]/event/text"
@@ -5859,6 +6079,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4958
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_32\""
 " and @lvl=\"1\"]/event/text"
@@ -5871,6 +6092,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4966
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_32\""
 " and @lvl=\"2\"]/event/text"
@@ -5883,6 +6105,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4974
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_32\""
 " and @lvl=\"3\"]/event/text"
@@ -5895,6 +6118,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4982
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_32\""
 " and @lvl=\"4\"]/event/text"
@@ -5907,6 +6131,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4990
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_32\""
 " and @lvl=\"5\"]/event/text"
@@ -5919,6 +6144,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:4999
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_33\""
 " and @lvl=\"1\"]/event/text"
@@ -5931,6 +6157,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5007
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_33\""
 " and @lvl=\"2\"]/event/text"
@@ -5943,6 +6170,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5015
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_33\""
 " and @lvl=\"3\"]/event/text"
@@ -5955,6 +6183,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5023
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_33\""
 " and @lvl=\"4\"]/event/text"
@@ -5967,6 +6196,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5031
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_33\""
 " and @lvl=\"5\"]/event/text"
@@ -5979,6 +6209,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5040
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"fish_aug_34_count\""
 " and @lvl=\"1\"]/event/text"
@@ -5991,6 +6222,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5048
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"fish_aug_34_count\""
 " and @lvl=\"2\"]/event/text"
@@ -6003,6 +6235,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5056
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"fish_aug_34_count\""
 " and @lvl=\"3\"]/event/text"
@@ -6015,6 +6248,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5064
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"fish_aug_34_count\""
 " and @lvl=\"4\"]/event/text"
@@ -6027,6 +6261,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5072
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"fish_aug_34_count\""
 " and @lvl=\"5\"]/event/text"
@@ -6039,6 +6274,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5081
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_35\""
 " and @lvl=\"1\"]/event/text"
@@ -6051,6 +6287,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5089
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_35\""
 " and @lvl=\"2\"]/event/text"
@@ -6063,6 +6300,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5097
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_35\""
 " and @lvl=\"3\"]/event/text"
@@ -6075,6 +6313,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5105
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_35\""
 " and @lvl=\"4\"]/event/text"
@@ -6087,6 +6326,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5113
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_35\""
 " and @lvl=\"5\"]/event/text"
@@ -6099,6 +6339,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5122
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_36\""
 " and @lvl=\"1\"]/event/text"
@@ -6111,6 +6352,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5130
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_36\""
 " and @lvl=\"2\"]/event/text"
@@ -6123,6 +6365,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5138
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_36\""
 " and @lvl=\"3\"]/event/text"
@@ -6135,6 +6378,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5146
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_36\""
 " and @lvl=\"4\"]/event/text"
@@ -6147,6 +6391,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5154
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_36\""
 " and @lvl=\"5\"]/event/text"
@@ -6159,6 +6404,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5163
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_37\""
 " and @lvl=\"1\"]/event/text"
@@ -6171,6 +6417,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5171
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_37\""
 " and @lvl=\"2\"]/event/text"
@@ -6183,6 +6430,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5179
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_37\""
 " and @lvl=\"3\"]/event/text"
@@ -6195,6 +6443,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5187
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_37\""
 " and @lvl=\"4\"]/event/text"
@@ -6207,6 +6456,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5195
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_4\"]/choice[@req=\"FISH_AUG_37\""
 " and @lvl=\"5\"]/event/text"
@@ -6229,6 +6479,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5212
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_41\""
 " and @lvl=\"1\"]/event/text"
@@ -6241,6 +6492,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5220
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_41\""
 " and @lvl=\"2\"]/event/text"
@@ -6253,6 +6505,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5228
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_41\""
 " and @lvl=\"3\"]/event/text"
@@ -6265,6 +6518,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5236
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_41\""
 " and @lvl=\"4\"]/event/text"
@@ -6277,6 +6531,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5244
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_41\""
 " and @lvl=\"5\"]/event/text"
@@ -6289,6 +6544,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5253
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_42\""
 " and @lvl=\"1\"]/event/text"
@@ -6301,6 +6557,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5261
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_42\""
 " and @lvl=\"2\"]/event/text"
@@ -6313,6 +6570,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5269
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_42\""
 " and @lvl=\"3\"]/event/text"
@@ -6325,6 +6583,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5277
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_42\""
 " and @lvl=\"4\"]/event/text"
@@ -6337,6 +6596,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5285
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_42\""
 " and @lvl=\"5\"]/event/text"
@@ -6349,6 +6609,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5294
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_43\""
 " and @lvl=\"1\"]/event/text"
@@ -6361,6 +6622,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5302
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_43\""
 " and @lvl=\"2\"]/event/text"
@@ -6373,6 +6635,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5310
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_43\""
 " and @lvl=\"3\"]/event/text"
@@ -6385,6 +6648,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5318
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_43\""
 " and @lvl=\"4\"]/event/text"
@@ -6397,6 +6661,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5326
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_43\""
 " and @lvl=\"5\"]/event/text"
@@ -6409,6 +6674,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5335
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_44\""
 " and @lvl=\"1\"]/event/text"
@@ -6421,6 +6687,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5343
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_44\""
 " and @lvl=\"2\"]/event/text"
@@ -6433,6 +6700,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5351
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_44\""
 " and @lvl=\"3\"]/event/text"
@@ -6445,6 +6713,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5359
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_44\""
 " and @lvl=\"4\"]/event/text"
@@ -6457,6 +6726,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5367
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_44\""
 " and @lvl=\"5\"]/event/text"
@@ -6469,6 +6739,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5376
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_45\""
 " and @lvl=\"1\"]/event/text"
@@ -6481,6 +6752,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5384
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_45\""
 " and @lvl=\"2\"]/event/text"
@@ -6493,6 +6765,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5392
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_45\""
 " and @lvl=\"3\"]/event/text"
@@ -6505,6 +6778,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5400
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_45\""
 " and @lvl=\"4\"]/event/text"
@@ -6517,6 +6791,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5408
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_45\""
 " and @lvl=\"5\"]/event/text"
@@ -6529,6 +6804,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5417
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_46\""
 " and @lvl=\"1\"]/event/text"
@@ -6541,6 +6817,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5425
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_46\""
 " and @lvl=\"2\"]/event/text"
@@ -6553,6 +6830,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5433
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_46\""
 " and @lvl=\"3\"]/event/text"
@@ -6565,6 +6843,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5441
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_46\""
 " and @lvl=\"4\"]/event/text"
@@ -6577,6 +6856,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5449
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_46\""
 " and @lvl=\"5\"]/event/text"
@@ -6589,6 +6869,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5458
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_47\""
 " and @lvl=\"1\"]/event/text"
@@ -6601,6 +6882,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5466
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_47\""
 " and @lvl=\"2\"]/event/text"
@@ -6613,6 +6895,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5474
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_47\""
 " and @lvl=\"3\"]/event/text"
@@ -6625,6 +6908,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5482
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_47\""
 " and @lvl=\"4\"]/event/text"
@@ -6637,6 +6921,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5490
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_47\""
 " and @lvl=\"5\"]/event/text"
@@ -6649,6 +6934,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5499
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_48\""
 " and @lvl=\"1\"]/event/text"
@@ -6661,6 +6947,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5507
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_48\""
 " and @lvl=\"2\"]/event/text"
@@ -6673,6 +6960,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5515
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_48\""
 " and @lvl=\"3\"]/event/text"
@@ -6685,6 +6973,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5523
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_48\""
 " and @lvl=\"4\"]/event/text"
@@ -6697,6 +6986,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5531
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_48\""
 " and @lvl=\"5\"]/event/text"
@@ -6709,6 +6999,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5540
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_49\""
 " and @lvl=\"1\"]/event/text"
@@ -6721,6 +7012,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5548
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_49\""
 " and @lvl=\"2\"]/event/text"
@@ -6733,6 +7025,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5556
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_49\""
 " and @lvl=\"3\"]/event/text"
@@ -6745,6 +7038,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5564
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_49\""
 " and @lvl=\"4\"]/event/text"
@@ -6757,6 +7051,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5572
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_49\""
 " and @lvl=\"5\"]/event/text"
@@ -6769,6 +7064,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5581
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_40\""
 " and @lvl=\"1\"]/event/text"
@@ -6781,6 +7077,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5589
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_40\""
 " and @lvl=\"2\"]/event/text"
@@ -6793,6 +7090,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5597
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_40\""
 " and @lvl=\"3\"]/event/text"
@@ -6805,6 +7103,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5605
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_40\""
 " and @lvl=\"4\"]/event/text"
@@ -6817,6 +7116,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5613
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_40\""
 " and @lvl=\"5\"]/event/text"
@@ -6829,6 +7129,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5622
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4A\""
 " and @lvl=\"1\"]/event/text"
@@ -6841,6 +7142,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5630
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4A\""
 " and @lvl=\"2\"]/event/text"
@@ -6853,6 +7155,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5638
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4A\""
 " and @lvl=\"3\"]/event/text"
@@ -6865,6 +7168,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5646
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4A\""
 " and @lvl=\"4\"]/event/text"
@@ -6877,6 +7181,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5654
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4A\""
 " and @lvl=\"5\"]/event/text"
@@ -6889,6 +7194,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5663
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4B\""
 " and @lvl=\"1\"]/event/text"
@@ -6901,6 +7207,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5671
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4B\""
 " and @lvl=\"2\"]/event/text"
@@ -6913,6 +7220,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5679
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4B\""
 " and @lvl=\"3\"]/event/text"
@@ -6925,6 +7233,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5687
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4B\""
 " and @lvl=\"4\"]/event/text"
@@ -6937,6 +7246,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5695
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4B\""
 " and @lvl=\"5\"]/event/text"
@@ -6949,6 +7259,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5704
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4C\""
 " and @lvl=\"1\"]/event/text"
@@ -6961,6 +7272,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5712
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4C\""
 " and @lvl=\"2\"]/event/text"
@@ -6973,6 +7285,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5720
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4C\""
 " and @lvl=\"3\"]/event/text"
@@ -6985,6 +7298,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5728
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4C\""
 " and @lvl=\"4\"]/event/text"
@@ -6997,6 +7311,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5736
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4C\""
 " and @lvl=\"5\"]/event/text"
@@ -7009,6 +7324,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5745
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4D\""
 " and @lvl=\"1\"]/event/text"
@@ -7021,6 +7337,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5753
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4D\""
 " and @lvl=\"2\"]/event/text"
@@ -7033,6 +7350,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5761
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4D\""
 " and @lvl=\"3\"]/event/text"
@@ -7045,6 +7363,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5769
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4D\""
 " and @lvl=\"4\"]/event/text"
@@ -7057,6 +7376,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5777
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4D\""
 " and @lvl=\"5\"]/event/text"
@@ -7069,6 +7389,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5786
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4E\""
 " and @lvl=\"1\"]/event/text"
@@ -7081,6 +7402,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5794
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4E\""
 " and @lvl=\"2\"]/event/text"
@@ -7093,6 +7415,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5802
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4E\""
 " and @lvl=\"3\"]/event/text"
@@ -7105,6 +7428,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5810
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4E\""
 " and @lvl=\"4\"]/event/text"
@@ -7117,6 +7441,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:5818
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_FISHING_STATS_5\"]/choice[@req=\"FISH_AUG_4E\""
 " and @lvl=\"5\"]/event/text"
