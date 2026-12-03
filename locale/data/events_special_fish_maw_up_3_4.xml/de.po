@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/fishier-than-light/"
+"dataevents_special_fish_maw_up_3_4xml/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:4
 msgid ""
@@ -11,6 +18,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:9
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_000_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -66,6 +74,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:74
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_100_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -121,6 +130,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:139
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_010_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -176,6 +186,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:204
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_001_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -231,6 +242,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:269
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_110_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -286,6 +298,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:337
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_011_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -326,6 +339,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:386
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_101_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -366,6 +380,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:435
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_200_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
@@ -421,6 +436,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_fish_maw_up_3_4.xml:503
+#, fuzzy
 msgid ""
 "data/events_special_fish_maw_up_3_4.xml$//event[@name=\"STORAGE_CHECK_FISH_MAW_3_4_020_UPGRADE\"]/choice[1]/text"
 msgstr "Doch nicht."
